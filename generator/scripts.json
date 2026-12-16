@@ -189,5 +189,149 @@
   ],
   "cta": "Automatic follow-ups chase the quote so you don't have to.",
   "link": "See what we do: emaascension.com/demos"
+ },
+ {
+  "id": "10_xmas_day",
+  "type": "nobody",
+  "audience": "Owner (trades)",
+  "kicker": "CHRISTMAS DAY",
+  "title": "Merry Christmas from <em class='gold'>EMA Ascension.</em>",
+  "lines": [
+   [
+    "NOBODY:",
+    "\u2026",
+    80
+   ],
+   [
+    "ENQUIRIES TODAY:",
+    "Still landing",
+    66
+   ],
+   [
+    "YOUR AUTO REPLY:",
+    "Already answered them",
+    66
+   ]
+  ],
+  "cta": "Enjoy the day. The replies are handled.",
+  "link": "See what we do: emaascension.com/demos",
+  "hits": [
+   2.0,
+   4.2,
+   6.4
+  ]
+ },
+ {
+  "id": "11_sunday_reset",
+  "type": "tip",
+  "audience": "Owner (trades)",
+  "kicker": "SUNDAY RESET",
+  "title": "Three minutes. <em class='gold'>Three questions.</em>",
+  "items": [
+   "Who did you quote last week?",
+   "Who still hasn't replied?",
+   "Who needs a nudge Monday?"
+  ],
+  "gap": 1.2,
+  "cta": "Automatic follow-ups answer all three for you.",
+  "link": "See what we do: emaascension.com/demos",
+  "hits": [
+   2.6,
+   3.8,
+   5.0
+  ]
+ },
+ {
+  "id": "12_found_you",
+  "type": "poll",
+  "audience": "Director / Other",
+  "kicker": "QUICK QUESTION",
+  "title": "How do new customers <em class='gold'>find you?</em>",
+  "items": [
+   "Word of mouth",
+   "Facebook",
+   "Google",
+   "A bit of everything"
+  ],
+  "cta": "Whichever it is, a fast reply and a clear website win the job.",
+  "link": "See what we do: emaascension.com/demos",
+  "hits": [
+   2.6,
+   3.6,
+   4.6,
+   5.6
+  ]
+ },
+ {
+  "id": "13_new_year_fixes",
+  "type": "tip",
+  "audience": "Owner (trades)",
+  "kicker": "BEFORE THE NEW YEAR",
+  "title": "Three fixes for <em class='gold'>fewer missed jobs.</em>",
+  "items": [
+   "Reply to every enquiry fast",
+   "Make booking one tap",
+   "Follow up every quote"
+  ],
+  "gap": 1.2,
+  "cta": "We can set all three up for you.",
+  "link": "See what we do: emaascension.com/demos",
+  "hits": [
+   2.6,
+   3.8,
+   5.0
+  ]
+ },
+ {
+  "id": "14_time_drain",
+  "type": "poll",
+  "audience": "Director",
+  "kicker": "HONEST QUESTION",
+  "title": "Biggest time drain in <em class='gold'>your business?</em>",
+  "items": [
+   "Chasing quotes",
+   "Answering the same questions",
+   "Booking jobs in",
+   "Paperwork"
+  ],
+  "cta": "Pick one. We'll show you how it can run itself.",
+  "link": "See what we do: emaascension.com/demos",
+  "hits": [
+   2.6,
+   3.6,
+   4.6,
+   5.6
+  ]
+ },
+ {
+  "id": "15_sunday_night",
+  "type": "nobody",
+  "audience": "Owner (trades)",
+  "kicker": "SUNDAY NIGHT",
+  "title": "Monday morning <em class='gold'>inbox.</em>",
+  "lines": [
+   [
+    "NOBODY:",
+    "\u2026",
+    80
+   ],
+   [
+    "A FULL INBOX:",
+    "Everyone waiting since Friday",
+    64
+   ],
+   [
+    "YOUR AUTO REPLY:",
+    "Sorted them on Sunday",
+    66
+   ]
+  ],
+  "cta": "Every enquiry answered, whatever day it lands.",
+  "link": "See what we do: emaascension.com/demos",
+  "hits": [
+   2.0,
+   4.2,
+   6.4
+  ]
  }
 ]
