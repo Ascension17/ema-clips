@@ -1,0 +1,193 @@
+[
+ {
+  "id": "01_missed_call",
+  "type": "poll",
+  "kicker": "QUICK QUESTION",
+  "title": "A customer rings while you're <em class='gold'>up a ladder.</em> What happens to the call?",
+  "items": [
+   "Goes to voicemail",
+   "I ring back later",
+   "Someone else picks up",
+   "Honestly, it's gone"
+  ],
+  "cta": "Missed calls turn into jobs when they get a reply straight away.",
+  "link": "See what we do: emaascension.com/demos",
+  "audience": "Owner (trades)",
+  "hits": [
+   2.6,
+   3.6,
+   4.6,
+   5.6
+  ]
+ },
+ {
+  "id": "02_nobody_9pm",
+  "type": "nobody",
+  "kicker": "WE'VE ALL BEEN THERE",
+  "title": "The <em class='gold'>9pm enquiry.</em>",
+  "lines": [
+   [
+    "NOBODY:",
+    "\u2026",
+    80
+   ],
+   [
+    "THE WEBSITE FORM AT 9PM:",
+    "Sits there until Monday",
+    66
+   ],
+   [
+    "YOUR COMPETITOR:",
+    "Replied in 30 seconds",
+    66
+   ]
+  ],
+  "cta": "Every enquiry answered in seconds, even when you're on the job.",
+  "link": "See what we do: emaascension.com/demos",
+  "audience": "Owner (trades)",
+  "hits": [
+   2.0,
+   4.2,
+   6.4
+  ]
+ },
+ {
+  "id": "03_website_check",
+  "type": "tip",
+  "kicker": "TWO MINUTE CHECK",
+  "title": "Is your website <em class='gold'>costing you jobs?</em>",
+  "items": [
+   "Say what you do without scrolling",
+   "Tap the phone number: does it call?",
+   "Send yourself a test enquiry"
+  ],
+  "gap": 1.2,
+  "cta": "Fail any of the three? You could be losing work without knowing.",
+  "link": "See what we do: emaascension.com/demos",
+  "audience": "Owner (trades)",
+  "hits": [
+   2.6,
+   3.8,
+   5.0
+  ]
+ },
+ {
+  "id": "04_where_leads",
+  "type": "poll",
+  "kicker": "HONEST QUESTION",
+  "title": "Where do your leads <em class='gold'>live right now?</em>",
+  "items": [
+   "A notebook",
+   "WhatsApp messages",
+   "A spreadsheet",
+   "A proper CRM"
+  ],
+  "cta": "Fine when it's quiet. The test is a busy week: who do you still owe a call back?",
+  "link": "See what we do: emaascension.com/demos",
+  "audience": "Director / Other",
+  "hits": [
+   2.6,
+   3.6,
+   4.6,
+   5.6
+  ]
+ },
+ {
+  "id": "05_nobody_christmas",
+  "type": "nobody",
+  "kicker": "CHRISTMAS EDITION",
+  "title": "The phone doesn't <em class='gold'>stop.</em>",
+  "lines": [
+   [
+    "NOBODY:",
+    "\u2026",
+    80
+   ],
+   [
+    "ENQUIRIES OVER CHRISTMAS:",
+    "Still coming in",
+    66
+   ],
+   [
+    "YOU, ON THE COUCH:",
+    "Who's replying?",
+    66
+   ]
+  ],
+  "cta": "An automatic reply keeps every enquiry warm until you're back.",
+  "link": "See what we do: emaascension.com/demos",
+  "audience": "Owner (trades)",
+  "hits": [
+   2.0,
+   4.2,
+   6.4
+  ]
+ },
+ {
+  "id": "06_booking",
+  "type": "poll",
+  "kicker": "SOUND FAMILIAR?",
+  "title": "\"Are you free Tuesday?\" <em class='gold'>\"No, Wednesday?\"</em>",
+  "items": [
+   "Tuesday: no",
+   "Wednesday: no",
+   "Thursday: maybe",
+   "Booking page: done"
+  ],
+  "gap": 0.9,
+  "cta": "An online booking page ends the back and forth.",
+  "link": "See what we do: emaascension.com/demos",
+  "audience": "Owner (trades)",
+  "hits": [
+   2.6,
+   3.5,
+   4.4,
+   5.300000000000001
+  ]
+ },
+ {
+  "id": "07_referral",
+  "type": "tip",
+  "audience": "Referral partner",
+  "kicker": "KNOW A BUSINESS OWNER?",
+  "title": "Know someone <em class='gold'>losing enquiries?</em>",
+  "items": [
+   "Calls going unanswered",
+   "Website form goes nowhere",
+   "No automatic follow-up"
+  ],
+  "gap": 1.2,
+  "cta": "Introduce them to us. We'll look after them properly.",
+  "link": "See what we do: emaascension.com/demos"
+ },
+ {
+  "id": "08_director",
+  "type": "tip",
+  "audience": "Director",
+  "kicker": "FOR DIRECTORS",
+  "title": "Three jobs you shouldn't be <em class='gold'>doing by hand.</em>",
+  "items": [
+   "Chasing every new enquiry",
+   "Booking and rebooking calls",
+   "Reminding people to turn up"
+  ],
+  "gap": 1.2,
+  "cta": "All three can run themselves in the background.",
+  "link": "See what we do: emaascension.com/demos"
+ },
+ {
+  "id": "09_trades_quote",
+  "type": "poll",
+  "audience": "Owner (trades)",
+  "kicker": "QUICK QUESTION",
+  "title": "You send a quote on Friday. <em class='gold'>When do you chase it?</em>",
+  "items": [
+   "Same day",
+   "Monday",
+   "When I remember",
+   "Never, if I'm honest"
+  ],
+  "cta": "Automatic follow-ups chase the quote so you don't have to.",
+  "link": "See what we do: emaascension.com/demos"
+ }
+]
