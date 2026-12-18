@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;background:#06120e;font-family:'DM Sans','Inter',sans-serif;color:#fff;overflow:hidden}
+#p{position:relative;width:1080px;height:1350px;background:radial-gradient(900px 700px at 80% 0%,rgba(212,175,55,.16),transparent 70%),linear-gradient(180deg,#06120e,#0e2c22);padding:70px 70px}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:800;letter-spacing:10px;font-size:28px;color:#d4af37}
+.tag{font-size:26px;letter-spacing:6px;color:#8fb3a6;font-weight:700}
+h1{font-size:96px;line-height:1.03;letter-spacing:-3px;font-weight:900;margin-top:0;margin-bottom:10px}
+h1 em{font-style:normal;color:#d4af37}
+.sub{font-size:40px;color:#cfe3d9;font-weight:600;margin-top:28px;line-height:1.25}
+.card{background:#10261e;border:2px solid rgba(212,175,55,.25);border-radius:36px;padding:34px 38px;margin-top:22px;font-size:42px;font-weight:700;line-height:1.2}
+.n{display:inline-flex;width:70px;height:70px;border-radius:50%;background:#d4af37;color:#1a1400;font-weight:900;align-items:center;justify-content:center;margin-right:26px;font-size:40px;flex:none}
+.row{display:flex;align-items:center}
+.foot{position:absolute;left:70px;right:70px;bottom:60px;display:flex;justify-content:space-between;align-items:center}
+.pill{background:#d4af37;color:#1a1400;font-weight:800;font-size:34px;padding:20px 40px;border-radius:60px}
+.small{font-size:26px;letter-spacing:5px;color:#8fb3a6;font-weight:700}
+.msg{border-radius:34px;padding:30px 36px;font-size:40px;font-weight:600;line-height:1.25;margin-top:22px;max-width:860px}
+.in{background:#1b3a30}.out{background:#d4af37;color:#1a1400;margin-left:auto;font-weight:700}
+.big{font-size:150px;font-weight:900;color:#d4af37;letter-spacing:10px;line-height:1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.grid .card{margin-top:0;font-size:38px;text-align:center}
+</style></head><body><div id="p"></div><script>
+const S={
+1:`<div class="top"><span>EMA ASCENSION</span><span class="tag">NOBODY:</span></div>
+<h1>Customer rings at 4pm. <em>You're up a roof.</em></h1>
+<div class="msg in">Customer: "Hi, can you quote my extension?"</div>
+<div class="msg out">You: [voicemail]</div>
+<div class="msg in">Customer rings the next number on Google.</div>
+<div class="sub" style="margin-top:36px">The next number they ring gets the job.</div>`,
+2:`<div class="top"><span>EMA ASCENSION</span><span class="tag">QUICK TIP</span></div>
+<h1>Missed a call? <em>Text back in 60 seconds.</em></h1>
+<div class="card row"><span class="n">1</span>Say sorry you missed them</div>
+<div class="card row"><span class="n">2</span>Ask what they need done</div>
+<div class="card row"><span class="n">3</span>Offer a time to talk</div>
+<div class="sub">Most people won't wait for a callback tonight.</div>`,
+3:`<div class="top"><span>EMA ASCENSION</span><span class="tag">YOUR TURN</span></div>
+<h1>Missed call on a job day. <em>What do you do?</em></h1>
+<div class="grid"><div class="card"><b style="color:#d4af37">A</b><br>Ring back at night</div><div class="card"><b style="color:#d4af37">B</b><br>Let it go to voicemail</div><div class="card"><b style="color:#d4af37">C</b><br>Text them straight back</div><div class="card"><b style="color:#d4af37">D</b><br>Ask someone else to answer</div></div>
+<div class="sub" style="margin-top:40px">Comment your letter. No judgement.</div>`,
+4:`<div class="top"><span>EMA ASCENSION</span><span class="tag">WHAT WE DO</span></div>
+<h1>Five things we <em>set up for you.</em></h1>
+<div class="card row"><span class="n">1</span>Missed call text back</div>
+<div class="card row"><span class="n">2</span>One inbox for every message</div>
+<div class="card row"><span class="n">3</span>Reviews on autopilot</div>
+<div class="card row"><span class="n">4</span>Website with booking</div>
+<div class="card row"><span class="n">5</span>Follow up that runs itself</div>`,
+5:`<div class="top"><span>EMA ASCENSION</span><span class="tag">QUOTES</span></div>
+<h1>Sent a quote and <em>heard nothing?</em></h1>
+<div class="sub">The job is usually won in the follow up.</div>
+<div class="card row"><span class="n" style="width:auto;border-radius:40px;padding:0 24px;font-size:32px">Day 1</span>Send the quote</div>
+<div class="card row"><span class="n" style="width:auto;border-radius:40px;padding:0 24px;font-size:32px">Day 3</span>Friendly nudge</div>
+<div class="card row"><span class="n" style="width:auto;border-radius:40px;padding:0 24px;font-size:32px">Day 7</span>Last check in</div>`,
+6:`<div class="top"><span>EMA ASCENSION</span><span class="tag">CHRISTMAS TIP</span></div>
+<h1>Finishing up for Christmas? <em>Tell them first.</em></h1>
+<div class="msg out" style="max-width:900px">"Thanks for getting in touch. We're finished up until the new year. Leave your name and what you need and we'll be back to you first thing."</div>
+<div class="sub">An automatic reply means nobody is left wondering.</div>`,
+7:`<div class="top"><span>EMA ASCENSION</span><span class="tag">MERRY CHRISTMAS</span></div>
+<div style="text-align:center"><div class="big">EMA</div><h1 style="margin-top:50px">Merry Christmas, <em>from all of us.</em></h1><div class="sub">Back in the new year, catching your missed calls.</div></div>`
+};
+const id=new URLSearchParams(location.search).get('d');
+const full=S[id];const k=full.indexOf('</span></div>')+13;const topH=full.slice(0,k),rest=full.slice(k);document.getElementById('p').innerHTML=topH+`<div style="position:absolute;top:140px;bottom:170px;left:70px;right:70px;display:flex;flex-direction:column;justify-content:center">${rest}</div>`+`<div class="foot"><span class="small">UK AND IRELAND</span><span class="pill">emaascension.com/demos</span></div>`;
+</script></body></html>
