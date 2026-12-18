@@ -54,7 +54,55 @@ const S={
 <div class="msg out" style="max-width:900px">"Thanks for getting in touch. We're finished up until the new year. Leave your name and what you need and we'll be back to you first thing."</div>
 <div class="sub">An automatic reply means nobody is left wondering.</div>`,
 7:`<div class="top"><span>EMA ASCENSION</span><span class="tag">MERRY CHRISTMAS</span></div>
-<div style="text-align:center"><div class="big">EMA</div><h1 style="margin-top:50px">Merry Christmas, <em>from all of us.</em></h1><div class="sub">Back in the new year, catching your missed calls.</div></div>`
+<div style="text-align:center"><div class="big">EMA</div><h1 style="margin-top:50px">Merry Christmas, <em>from all of us.</em></h1><div class="sub">Back in the new year, catching your missed calls.</div></div>`,
+8:`<div class="top"><span>EMA ASCENSION</span><span class="tag">REVIEWS</span></div>
+<h1>Happy customers <em>rarely leave reviews on their own.</em></h1>
+<div class="card row"><span class="n">1</span>Finish the job</div>
+<div class="card row"><span class="n">2</span>Send the review link the same day</div>
+<div class="card row"><span class="n">3</span>Reply to every review</div>
+<div class="sub">We set it up so it happens without you chasing.</div>`,
+9:`<div class="top"><span>EMA ASCENSION</span><span class="tag">ONE INBOX</span></div>
+<h1>Facebook. Instagram. WhatsApp. Email. Texts. <em>One inbox.</em></h1>
+<div class="grid"><div class="card">Facebook</div><div class="card">Instagram</div><div class="card">WhatsApp</div><div class="card">Email and texts</div></div>
+<div class="sub" style="margin-top:40px">Every enquiry in one place, so nothing gets missed.</div>`,
+10:`<div class="top"><span>EMA ASCENSION</span><span class="tag">BOOKINGS</span></div>
+<h1>"Are you free Tuesday?" <em>"No, Wednesday?"</em></h1>
+<div class="msg in">Are you free Tuesday?</div><div class="msg out">No, Wednesday?</div><div class="msg in">Hang on, I'll check my diary...</div>
+<div class="sub" style="margin-top:36px">A booking system lets customers pick a time themselves, any hour of the day.</div>`,
+11:`<div class="top"><span>EMA ASCENSION</span><span class="tag">MOBILE APPS</span></div>
+<h1>An app <em>with your name on it.</em></h1>
+<div class="card row"><span class="n">1</span>Customers or members book in the app</div>
+<div class="card row"><span class="n">2</span>Reminders go out automatically</div>
+<div class="card row"><span class="n">3</span>Offers and news in their pocket</div>
+<div class="sub">Gyms, clubs, salons and more. We build it for you.</div>`,
+12:`<div class="top"><span>EMA ASCENSION</span><span class="tag">ADMIN</span></div>
+<h1>Admin you <em>shouldn't be doing by hand.</em></h1>
+<div class="card row"><span class="n">1</span>Answering the same questions</div>
+<div class="card row"><span class="n">2</span>Confirming and reminding bookings</div>
+<div class="card row"><span class="n">3</span>Chasing quotes and invoices</div>
+<div class="sub">AI can take the first pass. You keep the final say.</div>`,
+13:`<div class="top"><span>EMA ASCENSION</span><span class="tag">EMAIL</span></div>
+<h1>When did you last <em>speak to past customers?</em></h1>
+<div class="card row"><span class="n">1</span>A thank you after the job</div>
+<div class="card row"><span class="n">2</span>A seasonal reminder</div>
+<div class="card row"><span class="n">3</span>News on a new service</div>
+<div class="sub">We run the email campaigns for you.</div>`,
+14:`<div class="top"><span>EMA ASCENSION</span><span class="tag">GET FOUND</span></div>
+<h1>Search your trade <em>and your town.</em> Where are you?</h1>
+<div class="card row"><span class="n">1</span>A website that loads fast</div>
+<div class="card row"><span class="n">2</span>Reviews people can see</div>
+<div class="card row"><span class="n">3</span>An easy way to enquire</div>
+<div class="sub">Website, SEO and reviews working together.</div>`,
+15:`<div class="top"><span>EMA ASCENSION</span><span class="tag">YOUR TURN</span></div>
+<h1>Biggest time drain <em>in your business?</em></h1>
+<div class="grid"><div class="card"><b style="color:#d4af37">A</b><br>Admin and paperwork</div><div class="card"><b style="color:#d4af37">B</b><br>Chasing quotes</div><div class="card"><b style="color:#d4af37">C</b><br>Answering the same questions</div><div class="card"><b style="color:#d4af37">D</b><br>Getting reviews</div></div>
+<div class="sub" style="margin-top:40px">Comment your letter.</div>`,
+16:`<div class="top"><span>EMA ASCENSION</span><span class="tag">HAPPY NEW YEAR</span></div>
+<div style="text-align:center"><div class="big">EMA</div><h1 style="margin-top:50px">Happy New Year, <em>from all of us.</em></h1><div class="sub">Here's to a busy and well organised 2027.</div></div>`,
+17:`<div class="top"><span>EMA ASCENSION</span><span class="tag">NEW YEAR</span></div>
+<h1>Pick one thing to sort <em>in January.</em></h1>
+<div class="grid"><div class="card"><b style="color:#d4af37">A</b><br>More reviews</div><div class="card"><b style="color:#d4af37">B</b><br>A better website</div><div class="card"><b style="color:#d4af37">C</b><br>Online booking</div><div class="card"><b style="color:#d4af37">D</b><br>Less admin</div></div>
+<div class="sub" style="margin-top:40px">Comment your letter.</div>`
 };
 const id=new URLSearchParams(location.search).get('d');
 const full=S[id];const k=full.indexOf('</span></div>')+13;const topH=full.slice(0,k),rest=full.slice(k);document.getElementById('p').innerHTML=topH+`<div style="position:absolute;top:140px;bottom:170px;left:70px;right:70px;display:flex;flex-direction:column;justify-content:center">${rest}</div>`+`<div class="foot"><span class="small">UK AND IRELAND</span><span class="pill">emaascension.com/demos</span></div>`;
