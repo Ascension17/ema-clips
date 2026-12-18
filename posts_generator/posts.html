@@ -35,7 +35,7 @@ const S={
 3:`<div class="top"><span>EMA ASCENSION</span><span class="tag">YOUR TURN</span></div>
 <h1>Missed call on a job day. <em>What do you do?</em></h1>
 <div class="grid"><div class="card"><b style="color:#d4af37">A</b><br>Ring back at night</div><div class="card"><b style="color:#d4af37">B</b><br>Let it go to voicemail</div><div class="card"><b style="color:#d4af37">C</b><br>Text them straight back</div><div class="card"><b style="color:#d4af37">D</b><br>Ask someone else to answer</div></div>
-<div class="sub" style="margin-top:40px">Comment your letter. No judgement.</div>`,
+<div class="sub" style="margin-top:40px">DM us and we'll show you how.</div>`,
 4:`<div class="top"><span>EMA ASCENSION</span><span class="tag">WHAT WE DO</span></div>
 <h1>Five things we <em>set up for you.</em></h1>
 <div class="card row"><span class="n">1</span>Missed call text back</div>
@@ -93,16 +93,22 @@ const S={
 <div class="card row"><span class="n">2</span>Reviews people can see</div>
 <div class="card row"><span class="n">3</span>An easy way to enquire</div>
 <div class="sub">Website, SEO and reviews working together.</div>`,
-15:`<div class="top"><span>EMA ASCENSION</span><span class="tag">YOUR TURN</span></div>
-<h1>Biggest time drain <em>in your business?</em></h1>
-<div class="grid"><div class="card"><b style="color:#d4af37">A</b><br>Admin and paperwork</div><div class="card"><b style="color:#d4af37">B</b><br>Chasing quotes</div><div class="card"><b style="color:#d4af37">C</b><br>Answering the same questions</div><div class="card"><b style="color:#d4af37">D</b><br>Getting reviews</div></div>
-<div class="sub" style="margin-top:40px">Comment your letter.</div>`,
+15:`<div class="top"><span>EMA ASCENSION</span><span class="tag">TIME DRAINS</span></div>
+<h1>Where a small business <em>loses its week.</em></h1>
+<div class="card row"><span class="n">1</span>Admin and paperwork</div>
+<div class="card row"><span class="n">2</span>Chasing quotes</div>
+<div class="card row"><span class="n">3</span>Answering the same questions</div>
+<div class="card row"><span class="n">4</span>Chasing reviews</div>
+<div class="sub">We take these off your plate.</div>`,
 16:`<div class="top"><span>EMA ASCENSION</span><span class="tag">HAPPY NEW YEAR</span></div>
 <div style="text-align:center"><div class="big">EMA</div><h1 style="margin-top:50px">Happy New Year, <em>from all of us.</em></h1><div class="sub">Here's to a busy and well organised 2027.</div></div>`,
 17:`<div class="top"><span>EMA ASCENSION</span><span class="tag">NEW YEAR</span></div>
-<h1>Pick one thing to sort <em>in January.</em></h1>
-<div class="grid"><div class="card"><b style="color:#d4af37">A</b><br>More reviews</div><div class="card"><b style="color:#d4af37">B</b><br>A better website</div><div class="card"><b style="color:#d4af37">C</b><br>Online booking</div><div class="card"><b style="color:#d4af37">D</b><br>Less admin</div></div>
-<div class="sub" style="margin-top:40px">Comment your letter.</div>`
+<h1>One thing to sort <em>in January?</em></h1>
+<div class="card row"><span class="n">1</span>More reviews</div>
+<div class="card row"><span class="n">2</span>A better website</div>
+<div class="card row"><span class="n">3</span>Online booking</div>
+<div class="card row"><span class="n">4</span>Less admin</div>
+<div class="sub">DM us and we'll show you how.</div>`
 };
 const id=new URLSearchParams(location.search).get('d');
 const full=S[id];const k=full.indexOf('</span></div>')+13;const topH=full.slice(0,k),rest=full.slice(k);document.getElementById('p').innerHTML=topH+`<div style="position:absolute;top:140px;bottom:170px;left:70px;right:70px;display:flex;flex-direction:column;justify-content:center">${rest}</div>`+`<div class="foot"><span class="small">UK AND IRELAND</span><span class="pill">emaascension.com/demos</span></div>`;
